@@ -1,17 +1,8 @@
-# Metalliq — Global Trade of Valuable Metals
+# Metalliq - Global Trade of Valuable Metals
 
 Interactive Streamlit analytics dashboard tracking global trade flows, bilateral networks, price trends, and country profiles for precious, industrial, and battery metals (Gold, Silver, Platinum, Palladium, Copper, Lithium, Cobalt, and Rare Earth Elements).
 
-**Live App:** [metalliq.onrender.com](https://metalliq.onrender.com)
-
-## Dashboard Pages
-
-- **Home (`app.py`)** — Cumulative and annual trade overview, metal market share, and quick module launcher
-- **Global Overview** — Multi-year trade trends, export vs. import balance, and metal-to-country treemaps
-- **Price Trends** — Historical prices, Base-100 index comparisons, correlation heatmap, YoY swings, and price vs. volume scatter
-- **Trade Maps** — Interactive choropleth maps for exports, imports, and net trade balance with year animation
-- **Trade Networks** — Bilateral trade corridors via Sankey diagrams and PyVis force-directed network graphs
-- **Country Deep Dive** — National trade profiles, side-by-side country comparisons, and top trading partners
+**Live App:** metalliq.onrender.com
 
 ## Tech Stack
 
@@ -65,10 +56,3 @@ streamlit run app.py
 
 The application will be available at `http://localhost:8501`.
 
----
-
-## Deployment (Render)
-
-- **Build Command:** `pip install -r requirements.txt`
-- **Start Command:** `streamlit run app.py --server.port $PORT --server.address 0.0.0.0`
-- **Health Check Path:** `/_stcore/health`

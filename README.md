@@ -1,8 +1,8 @@
 # Metalliq - Global Trade of Valuable Metals
 
-Interactive Streamlit analytics dashboard tracking global trade flows, bilateral networks, price trends, and country profiles for precious, industrial, and battery metals (Gold, Silver, Platinum, Palladium, Copper, Lithium, Cobalt, and Rare Earth Elements).
+Interactive analytics dashboard tracking global trade flows, bilateral networks, price trends, and country profiles for precious, industrial, and battery metals (Gold, Silver, Platinum, Palladium, Copper, Lithium, Cobalt, and Rare Earth Elements).
 
-**Live App:** metalliq.onrender.com
+**Live App:** [metalliq.onrender.com](https://metalliq.onrender.com)
 
 ## Tech Stack
 

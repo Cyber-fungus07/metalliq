@@ -44,7 +44,7 @@ st.subheader(f"Top Trade Flows: {metal} ({year})")
 
 sources = routes["reporter"].tolist()
 targets = routes["partner"].tolist()
-nodes = list(pd.unique(sources + targets))
+nodes = list(dict.fromkeys(sources + targets))
 node_ids = {name: i for i, name in enumerate(nodes)}
 
 fig = go.Figure(

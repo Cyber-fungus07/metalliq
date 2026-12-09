@@ -70,7 +70,14 @@ st.plotly_chart(fig, use_container_width=True)
 
 st.subheader("Interactive Network Graph")
 
-net = Network(height="600px", width="100%", bgcolor="#222222", font_color="white", directed=True)
+net = Network(
+    height="600px",
+    width="100%",
+    bgcolor="#222222",
+    font_color="white",
+    directed=True,
+    cdn_resources="in_line",
+)
 net.barnes_hut()
 
 totals = {}

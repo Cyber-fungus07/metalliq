@@ -46,6 +46,8 @@ Thumbs.db
 .env.*
 !.env.example
 
-# Large raw data files (keep processed/parquet and geojson if small)
-# Un-comment the line below if you don't want raw excel/csv trade data in git:
-# data/raw/*.xlsx
+# PyVis generated runtime assets
+lib/
+
+# Large raw data files (keep processed/parquet)
+data/raw/*.xlsx
